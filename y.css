@@ -1,0 +1,64 @@
+body {
+  background-color: black;
+  color: #ffffff; 
+}
+.jn {
+  color:
+	#38bdf8
+
+}
+.feb {
+  color:#0284c7
+}
+.rch {
+  color:#bbf7d0
+}
+.pril {
+  color:
+	#4ade80
+
+}
+.my {
+  color:
+	#16a34a
+
+}
+.june {
+  color:#fef08a
+}
+.jul {
+  color:#facc15
+}
+.ug {
+  color:#fb923c
+}
+.tember {
+  color:
+	#ca8a04
+
+}
+.oc {
+  color:hsl(41, 69%, 31%)
+}
+.nv {
+  color:#5c210b
+}
+.dc {
+  color:#bae6fd
+}
+a,
+a:visited {
+  color: #0369a1;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+a:hover {
+  color: #f0f9ff;
+  text-decoration: underline;
+}
+a:active {
+  color: #bae6fd;
+}
+body.prigprig {
+  background-color: #36393f;
+}
